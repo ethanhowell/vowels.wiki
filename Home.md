@@ -19,7 +19,7 @@ Stack A: `1 2 3`
 Command: `aaa`  
 Stack A: `1 5`  
 #### Subtraction
-_Syntax: `[a][e][stack]`_
+_Syntax: `ae[stack]`_
 
 The vowel `e` marks a subtraction command. This command pops the top 2 elements off the destination stack, subtracts the top elements from the second element, stores any underflow in the Underflow Status Register, and pushes the difference if there was no underflow, or 0 otherwise, back to the stack. The value of the top of the stack minus the value of the Underflow Register is the difference.
 
@@ -27,22 +27,43 @@ Example:
 Stack A: `1 2 3`  
 Command: `aea`  
 Stack A: `1 0`  
+Underflow Register: `1`  
 #### Bitwise AND
-_Syntax: `[arithmetic][and][stack]`_
+_Syntax: `ai[stack]`_
 
 The vowel `i` marks a bitwise AND command. This command pops the top 2 elements off the destination stack, bitwise ANDs them together, and pushes the result back to the stack.
+
+Example:  
+Stack A: `1 2 3`  
+Command: `aia`  
+Stack A: `1 2`  
 #### Boolean NOT
-_Syntax: `[arithmetic][not][stack]`_
+_Syntax: `ao[stack]`_
 
 The vowel `o` marks a boolean NOT command. This command pops the top element off the destination stack and pushes either 1 if the element was equal to 0, or 0 otherwise.
+
+Example:  
+Stack A: `1 2 3`  
+Command: `aoa`  
+Stack A: `1 2 0`  
 #### Bitwise OR
-_Syntax: `[arithmetic][or][stack]`_
+_Syntax: `au[stack]`_
 
 The vowel `u` marks a bitwise OR command. This command pops the top 2 elements off the destination stack, bitwise ORs them together, and pushes the result back to the stack.
+
+Example:  
+Stack A: `1 2 3`  
+Command: `aua`  
+Stack A: `1 3`  
 #### Bitwise XOR
-_Syntax: `[arithmetic][xor][stack]`_
+_Syntax: `ay[stack]`_
 
 The vowel `y` marks a bitwise XOR command. This command pops the top 2 elements off the destination stack, bitwise XORs them together, and pushes the result back to the stack.
+
+Example:  
+Stack A: `1 2 3`  
+Command: `aya`  
+Stack A: `1 1`  
 
 ### Data Juggling
 The vowel `e` begins a data juggling command. There are 5 sub-commands:

@@ -12,16 +12,21 @@ The vowel `a` begins an arithmetic command. There are 6 sub-commands:
 #### Addition
 _Syntax: `aa[stack]`_
 
-The vowel `a` marks an addition command. This command pops the top 2 elements off the destination stack, adds them, stores any overflow in the Overflow Status Register, and pushes the sum back to the stack.
+The vowel `a` marks an addition command. This command pops the top 2 elements off the destination stack, adds them, stores any overflow in the Overflow Status Register, and pushes the sum if there was no overflow, or 255 otherwise, back to the stack. The value of the top of the stack plus the value of the Overflow Register is the sum.
 
 Example:  
 Stack A: `1 2 3`  
 Command: `aaa`  
 Stack A: `1 5`  
 #### Subtraction
-_Syntax: `[arithmetic][subtraction][stack]`_
+_Syntax: `[a][e][stack]`_
 
-The vowel `e` marks a subtraction command. This command pops the top 2 elements off the destination stack, subtracts the top elements from the second element, stores any underflow in the Underflow Status Register, and pushes the difference back to the stack.
+The vowel `e` marks a subtraction command. This command pops the top 2 elements off the destination stack, subtracts the top elements from the second element, stores any underflow in the Underflow Status Register, and pushes the difference if there was no underflow, or 0 otherwise, back to the stack. The value of the top of the stack minus the value of the Underflow Register is the difference.
+
+Example:  
+Stack A: `1 2 3`  
+Command: `aea`  
+Stack A: `1 0`  
 #### Bitwise AND
 _Syntax: `[arithmetic][and][stack]`_
 

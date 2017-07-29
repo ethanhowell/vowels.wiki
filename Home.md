@@ -67,26 +67,56 @@ Stack A: `1 1`
 
 ### Data Juggling
 The vowel `e` begins a data juggling command. There are 5 sub-commands:
-#### Duplicate
-_Syntax: `[data][duplicate][stack]`_
-
-The vowel `a` marks a duplicate command. This command duplicates the top element of the stack. It is identical to the `[data][copy][stack][stack]` where the stacks are the same. If the stack is empty, a runtime error occurs.
 #### Copy
-_Syntax: `[data][duplicate][stack | register | status register | number][stack | register]`_
+_Syntax: `ee[stack | register | status register | number][stack | register]`_
 
 The vowel `e` marks a copy command. This command takes the value of the first destination (or the top element of the stack, error if stack is empty) and copies it to the second destination (pushes it to the stack, sets the register's value).
-#### Swap
-_Syntax: `[data][swap][stack]`_
 
-The vowel `i` marks a swap command. This command swaps the top 2 elements of the stack (i.e., if the stack contains `A B` and _B_ is on top, calling swap makes the stack look like `B A`). If the stack's size is less than 2, a runtime error occurs.
+Example:  
+Stack A: `1 2 3`  
+Command: `eeyeeeua`  
+Stack A: `1 2 3 4`  
+
+#### Duplicate
+_Syntax: `ea[stack]`_
+
+The vowel `a` marks a duplicate command. This command duplicates the top element of the stack. It is identical to the `[data][copy][stack][stack]` where the stacks are the same. If the stack is empty, a runtime error occurs.
+
+Example:  
+Stack A: `1 2 3`  
+Command: `eaa`  
+Stack A: `1 2 3 3`  
+
+#### Swap
+_Syntax: `ei[stack]`_
+
+The vowel `i` marks a swap command. This command swaps the top 2 elements of the stack. If the stack's size is less than 2, a runtime error occurs.
+
+Example:  
+Stack A: `1 2 3`  
+Command: `eia`  
+Stack A: `1 3 2`  
+
 #### Pop
 _Syntax: `[data][pop][stack]`_
 
 The vowel `o` marks a pop command. This command pops the top element off the stack. If the stack is empty, a runtime error occurs.
-#### Rotate
-_Syntax: `[data][rotate][stack]`_
 
-The vowel `u` marks a rotate command. This command rotates the top 3 elements of the stack (i.e., if the stack contains `A B C` and _C_ is on top, calling duplicate makes the stack look like `B C A`). If the stack's size is less than 3, a runtime error occurs.
+Example:  
+Stack A: `1 2 3`  
+Command: `eoa`  
+Stack A: `1 2`  
+
+#### Rotate
+_Syntax: `eu[stack]`_
+
+The vowel `u` marks a rotate command. This command rotates the top 3 elements of the stack. If the stack's size is less than 3, a runtime error occurs.
+
+Example:  
+Stack A: `1 2 3`  
+Command: `eua`  
+Stack A: `2 3 1`  
+
 
 ### Block
 _Syntax: `[block][block-type][condition][stack | register | status register]`_

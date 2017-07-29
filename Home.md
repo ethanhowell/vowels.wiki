@@ -88,9 +88,21 @@ The vowel `o` marks the end of a block.
 ### Input / Output
 The vowel `u` begins an I/O command. There are 4 sub-commands:
 #### Read Character
+_Syntax: `[io][read][stack | register]`_
+
+The vowel `a` marks a read command. This command reads the ASCII value of the next inputted character into the stack or register.
 #### Write String
+_Syntax: `[io][swrite][stack | string]`_
+
+The vowel `e` marks a write string command. This command writes either a string (which is a `y` followed by integers, end of string is marked by the number 0) or a stack (finds the number 0 closest to the top of the stack and prints off elements from the bottom up, popping as it goes, or if no 0 is in the stack, writes the entire stack to the screen).
 #### Write Character
+_Syntax: `[io][cwrite][stack | register | number]`_
+
+The vowel `i` marks a write character command. This command writes the character corresponding to the ASCII value of the destination.
 #### Write Number
+_Syntax: `[io][nwrite][stack | register | status register | number]`_
+
+The vowel `o` marks a write number command. This command writes the value of the destination.
 
 ### End of Program
 Anytime the vowel `y` appears as a command (or the End of File) the interpreter stop interpreting. This allows the programmer to insert comments using vowels at the end of the program.

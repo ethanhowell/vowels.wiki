@@ -37,10 +37,25 @@ The vowel `y` marks a bitwise XOR command. This command pops the top 2 elements 
 ### Data Juggling
 The vowel `e` begins a data juggling command. There are 5 sub-commands:
 #### Duplicate
+_Syntax: `[data][duplicate][stack]`_
+
+The vowel `a` marks a duplicate command. This command duplicates the top element of the stack. It is identical to the `[data][copy][stack][stack]` where the stacks are the same. If the stack is empty, a runtime error occurs.
 #### Copy
+_Syntax: `[data][duplicate][stack | register | status register | number][stack | register]`_
+
+The vowel `e` marks a copy command. This command takes the value of the first destination (or the top element of the stack, error if stack is empty) and copies it to the second destination (pushes it to the stack, sets the register's value).
 #### Swap
+_Syntax: `[data][swap][stack]`_
+
+The vowel `i` marks a swap command. This command swaps the top 2 elements of the stack (i.e., if the stack contains `A B` and _B_ is on top, calling swap makes the stack look like `B A`). If the stack's size is less than 2, a runtime error occurs.
 #### Pop
+_Syntax: `[data][pop][stack]`_
+
+The vowel `o` marks a pop command. This command pops the top element off the stack. If the stack is empty, a runtime error occurs.
 #### Rotate
+_Syntax: `[data][rotate][stack]`_
+
+The vowel `u` marks a rotate command. This command rotates the top 3 elements of the stack (i.e., if the stack contains `A B C` and _C_ is on top, calling duplicate makes the stack look like `B C A`). If the stack's size is less than 3, a runtime error occurs.
 
 ### Block
 The vowel `i` begins a block command. There are 2 types of commands:

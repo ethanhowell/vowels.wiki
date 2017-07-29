@@ -108,11 +108,25 @@ The vowel `o` marks a write number command. This command writes the value of the
 Anytime the vowel `y` appears as a command (or the End of File) the interpreter stop interpreting. This allows the programmer to insert comments using vowels at the end of the program.
 
 ## Destinations
-There are 4 categories of destination arguments- Stacks, Registers, Status Registers, and Numbers:
+There are 4 categories of destination arguments- Stacks, Registers, Status Registers, and Numbers. Each destination has a storage capacity of 8 bits.
 ### Stacks
+There are two stacks: Stack A and Stack E. Each stack is represented by the vowel it corresponds to (e.g., Stack A is represented by the vowel `a`).
 ### Registers
+There are three registers: Register I, Register O, and Register U. Each register is represented by the vowel it corresponds to (e.g., Register I is represented by the vowel `i`).
 ### Status Registers
+There are five status registers, each prefixed by `yy` to mark it as a status register:
+#### Stack A Size
+Represented by the vowel `a`. Holds the size of Stack A or 255 if the size is greater than or equal to that amount.
+#### Stack E Size
+Represented by the vowel `e`. Holds the size of Stack E or 255 if the size is greater than or equal to that amount.
+#### Overflow
+Represented by the vowel `i`. Holds the amount of overflow from the last addition command, initially at 0 (e.g., if 200 and 75 are added, the Overflow Register holds the value 20 (275 - 255, the max value held in storage)). If no overflow occurs, then register has the value 0.
+#### Underflow
+Represented by the vowel `o`. Holds the amount of underflow from the last subtraction command, initially at 0 (e.g., if 200 is subtracted from 75, the Underflow Register holds the value 124 (-(75 - 200))). If no underflow occurs, then register has the value 0.
+#### EOF
+Represented by the vowel `u`. Holds a 1 if an end-of-file occurred on a read operation, 0 otherwise.
 ### Numbers
+Prefixed by the vowel `y` (unless the number is part of a string, in that case only the first number is prefixed by that vowel). The next 4 vowels represent the number in base 5 notation, where `e` corresponds to the digit 0, `a` to the digit 1, `o` to the digit 2, `i` to the digit 3, and `u` to the digit 4. If the number is larger than 255, then only the least-significant 8 bits are used to read the number.
 
 ## Sample Programs:
 ### HelloWorld.vw

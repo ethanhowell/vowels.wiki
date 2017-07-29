@@ -149,7 +149,9 @@ Prefixed by the vowel `y` (unless the number is part of a string, in that case o
 	y
 ## Cat.vw
 	ieeyyu
-	uae
-	uie
+	   uae
+	   iaeyyu
+	      uie
+	   o
 	o
 	y

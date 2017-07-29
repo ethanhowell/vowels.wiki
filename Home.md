@@ -98,7 +98,7 @@ Command: `eia`
 Stack A: `1 3 2`  
 
 #### Pop
-_Syntax: `[data][pop][stack]`_
+_Syntax: `eo[stack]`_
 
 The vowel `o` marks a pop command. This command pops the top element off the stack. If the stack is empty, a runtime error occurs.
 

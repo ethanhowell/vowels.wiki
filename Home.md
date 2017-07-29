@@ -58,19 +58,29 @@ _Syntax: `[data][rotate][stack]`_
 The vowel `u` marks a rotate command. This command rotates the top 3 elements of the stack (i.e., if the stack contains `A B C` and _C_ is on top, calling duplicate makes the stack look like `B C A`). If the stack's size is less than 3, a runtime error occurs.
 
 ### Block
+_Syntax: `[block][block-type][condition][stack | register | status register]`_
+
 The vowel `i` begins a block command. There are 2 types of commands:
 #### If
+The vowel `a` marks an if command. The following code block executes once, depending on the value of the conditional.
 #### While
+The vowel `e` marks an while command. The following code block executes as long as the conditional evaluates to true.
 
 ***
 
-In addition, each type of command has 6 sub-commands:
+In addition, each type of command has 6 conditions:
 #### Not Equal to Zero
+Represented by the vowel `a`. The conditional evaluates to true if the value of the destination is not 0.
 #### Equal to Zero
+Represented by the vowel `e`. The conditional evaluates to true if the value of the destination is 0.
 #### Negative
+Represented by the vowel `i`. The conditional evaluates to true if the most significant bit of the destination is set.
 #### Positive
+Represented by the vowel `o`. The conditional evaluates to true if the most significant bit of the destination is not set and the value of the destination is not 0.
 #### Not Positive
+Represented by the vowel `o`. The conditional evaluates to true if the most significant bit of the destination is not set or the value of the destination is 0.
 #### Not Negative
+Represented by the vowel `y`. The conditional evaluates to true if the most significant bit of the destination is not set.
 
 ### End Block
 The vowel `o` marks the end of a block.

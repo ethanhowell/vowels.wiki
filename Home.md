@@ -5,14 +5,19 @@ Vowels is a new, esoteric programming language where the only valid symbols are 
 The basic structure of a Vowels command is `[command][subcommand][destination]`. Most commands adhere very closely to that structure, although some differ slightly. 
 
 ## Commands
-Vowels contains 5 different command groups: Arithmetic, Data Juggling, Blocks, End Blocks, and Input/Output.
+Vowels contains 5 different command groups: Arithmetic, Data Juggling, Blocks, End Blocks, and Input/Output. _(Note: in all examples, the top of the stack is at the end, e.g., if the stack is `A B C`, then `C` is the top.)_
 
 ### Arithmetic
 The vowel `a` begins an arithmetic command. There are 6 sub-commands:
 #### Addition
-_Syntax: `[arithmetic][addition][stack]`_
+_Syntax: `aa[stack]`_
 
 The vowel `a` marks an addition command. This command pops the top 2 elements off the destination stack, adds them, stores any overflow in the Overflow Status Register, and pushes the sum back to the stack.
+
+Example:  
+Stack A: `1 2 3`  
+Command: `aaa`  
+Stack A: `1 5`  
 #### Subtraction
 _Syntax: `[arithmetic][subtraction][stack]`_
 

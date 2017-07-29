@@ -119,7 +119,7 @@ Stack A: `2 3 1`
 
 
 ### Block
-_Syntax: `[block][block-type][condition][stack | register | status register]`_
+_Syntax: `i[block-type][condition][stack | register | status register]`_
 
 The vowel `i` begins a block command. There are 2 types of commands:
 #### If
@@ -144,26 +144,54 @@ Represented by the vowel `o`. The conditional evaluates to true if the most sign
 Represented by the vowel `y`. The conditional evaluates to true if the most significant bit of the destination is not set.
 
 ### End Block
-The vowel `o` marks the end of a block.
+The vowel `o` marks the end of a block. Every block needs an end, and there cannot be more ends than blocks (it must be balanced).
 
 ### Input / Output
 The vowel `u` begins an I/O command. There are 4 sub-commands:
 #### Read Character
-_Syntax: `[io][read][stack | register]`_
+_Syntax: `ua[stack | register]`_
 
 The vowel `a` marks a read command. This command reads the ASCII value of the next inputted character into the stack or register.
-#### Write String
-_Syntax: `[io][swrite][stack | string]`_
 
-The vowel `e` marks a write string command. This command writes either a string (which is a `y` followed by integers, end of string is marked by the number 0) or a stack (finds the number 0 closest to the top of the stack and prints off elements from the bottom up, popping as it goes, or if no 0 is in the stack, writes the entire stack to the screen).
+Example:  
+Stack A: `1 2 3`  
+Command: `uaa`  
+Input: `4`  
+Stack A: `1 2 3 52`  
+
+#### Write String
+_Syntax: `ue[stack | string]`_
+
+The vowel `e` marks a write string command. This command writes either a string (which is a `y` followed by integers, end of string is marked by the number 0) or a stack (finds the number 0 closest to the top of the stack and prints off elements from the bottom up, popping as it goes, or if no 0 is in the stack, writes the entire stack to the screen) The ASCII value of the numbers in the stack or string is printed.
+
+Example:  
+Stack A: `49 50 51`  
+Command: `uea`  
+Output: `123`  
+Stack A: _`empty`_  
+
 #### Write Character
-_Syntax: `[io][cwrite][stack | register | number]`_
+_Syntax: `ui[stack | register | number]`_
 
 The vowel `i` marks a write character command. This command writes the character corresponding to the ASCII value of the destination.
+
+Example:  
+Stack A: `52 48`  
+Command: `uia`  
+Output: `0`  
+Stack A: `52`  
+
 #### Write Number
-_Syntax: `[io][nwrite][stack | register | status register | number]`_
+_Syntax: `uo[stack | register | status register | number]`_
 
 The vowel `o` marks a write number command. This command writes the value of the destination.
+
+Example:  
+Stack A: `1 2 3`  
+Command: `uoa`  
+Output: `3`  
+Stack A: `1 2`  
+
 
 ### End of Program
 Anytime the vowel `y` appears as a command (or the End of File) the interpreter stop interpreting. This allows the programmer to insert comments using vowels at the end of the program.

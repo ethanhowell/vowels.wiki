@@ -1,6 +1,8 @@
 # The Vowels Programming language
 Vowels is a new, esoteric programming language where the only valid symbols are the English vowels (a, e, i, o, u, y -- case insensitive).
 
+This page contains the reference documentation. For a gentler introduction to the language, read one or more of the walkthroughs in the sidebar.
+
    * [Structure](#structure)
       * [Commands](#commands)
          * [Arithmetic](#arithmetic)

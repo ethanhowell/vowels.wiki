@@ -26,4 +26,4 @@ Now save a text file with the name program.vw in that folder with these contents
 
 Now, go back to your terminal, and run `./vowels program.vw`
 
-You should see the text "Hello, world!" printed to the screen.
+You should see the text "Hello, world!" printed to the console.

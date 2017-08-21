@@ -1,6 +1,51 @@
 # The Vowels Programming language
 Vowels is a new, esoteric programming language where the only valid symbols are the English vowels (a, e, i, o, u, y -- case insensitive).
 
+   * [Structure](#structure)
+      * [Commands](#commands)
+         * [Arithmetic](#arithmetic)
+            * [Addition](#addition)
+            * [Subtraction](#subtraction)
+            * [Bitwise AND](#bitwise-and)
+            * [Boolean NOT](#boolean-not)
+            * [Bitwise OR](#bitwise-or)
+            * [Bitwise XOR](#bitwise-xor)
+         * [Data Juggling](#data-juggling)
+            * [Copy](#copy)
+            * [Duplicate](#duplicate)
+            * [Swap](#swap)
+            * [Pop](#pop)
+            * [Rotate](#rotate)
+         * [Block](#block)
+            * [If](#if)
+            * [While](#while)
+            * [Not Equal to Zero](#not-equal-to-zero)
+            * [Equal to Zero](#equal-to-zero)
+            * [Negative](#negative)
+            * [Positive](#positive)
+            * [Not Positive](#not-positive)
+            * [Not Negative](#not-negative)
+         * [End Block](#end-block)
+         * [Input / Output](#input--output)
+            * [Read Character](#read-character)
+            * [Write String](#write-string)
+            * [Write Character](#write-character)
+            * [Write Number](#write-number)
+         * [End of Program](#end-of-program)
+      * [Destinations](#destinations)
+         * [Stacks](#stacks)
+         * [Registers](#registers)
+         * [Status Registers](#status-registers)
+            * [Stack A Size](#stack-a-size)
+            * [Stack E Size](#stack-e-size)
+            * [Overflow](#overflow)
+            * [Underflow](#underflow)
+            * [EOF](#eof)
+         * [Numbers](#numbers)
+      * [Sample Programs:](#sample-programs)
+         * [HelloWorld.vw](#helloworldvw)
+         * [Cat.vw](#catvw)
+
 # Structure
 The basic structure of a Vowels command is `[command][subcommand][destination]`. Most commands adhere very closely to that structure, although some differ slightly. 
 
@@ -236,7 +281,7 @@ Prefixed by the vowel `y` (unless the number is part of a string, in that case o
 	eeoe
 	eeee
 	y
-## Cat.vw
+### Cat.vw
 	ieeyyu
 	   uae
 	   iaeyyu

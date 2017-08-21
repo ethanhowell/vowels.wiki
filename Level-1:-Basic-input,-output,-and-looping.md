@@ -1,3 +1,8 @@
+In this level, we cover:
+* Reading from standard input
+* Writing to standard output
+* Basic while loops
+
 ## Single Character Input & Output
 
     uaa
@@ -19,7 +24,7 @@ Now let's wrap it in a while loop!
       uia
     o
 
-Does the some as above, but loops until the user inputs `ctrl+D` (EOF).
+This does the some as the above program, but loops until the user inputs `ctrl+D` (EOF).
 
 1. ie -> While
 2. e -> not equal to zero
@@ -28,7 +33,7 @@ Does the some as above, but loops until the user inputs `ctrl+D` (EOF).
 5. uia -> Write character from stack A
 6. o -> End of while block.
 
-This prints out the entire input string, rather than just the first character! Why?
+Notice that this prints out the entire input string, rather than just the first character of each input! Why?
 
 Stack A reads from the standard input buffer (stdin). When the user inputs characters into your program, they are _appended_ to the standard input buffer. The while loop in this program churns through stdin until it hits the EOF character. So, it will print out every value from the buffer until the end.
 

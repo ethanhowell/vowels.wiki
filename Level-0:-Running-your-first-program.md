@@ -5,6 +5,7 @@ Run these commands in your terminal (assuming you have git installed):
     make
 
 Now save a text file with the name program.vw in that folder with these contents:
+
     ue
     yeouo
     euea

@@ -1,4 +1,5 @@
 Run these commands in your terminal (assuming you have git installed):
+
     git clone https://github.com/ethanhowell/vowels.git
     cd vowels
     make

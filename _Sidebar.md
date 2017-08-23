@@ -4,3 +4,4 @@
     * [Level 1: Basic input, output, and looping](/ethanhowell/vowels/wiki/Level-1:-Basic-input,-output,-and-looping)
     * [Level 2: Printing strings](/ethanhowell/vowels/wiki/Level-2:-Printing-strings)
     * [Level 3: Using registers and stacks](/ethanhowell/vowels/wiki/Level-3:-Using-registers-and-stacks)
+    * [Level 4: Conditionals and arithmetic](/ethanhowell/vowels/wiki/Level-4:-Conditionals-and-arithmetic)

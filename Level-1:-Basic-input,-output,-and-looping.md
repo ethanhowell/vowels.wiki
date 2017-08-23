@@ -10,10 +10,10 @@ In this level, we cover:
 
 This program waits for keyboard input from the user. When <enter> is pressed, the first character inputted is printed back.
 
-1. ua -> Read character
-2. a  -> into stack A
-3. ui -> Write character
-4. a  -> from stack A
+1. `ua` -> Read character
+2. `a ` -> into stack A
+3. `ui` -> Write character
+4. `a ` -> from stack A
 
 Now let's wrap it in a while loop!
 
@@ -26,12 +26,14 @@ Now let's wrap it in a while loop!
 
 This does the some as the above program, but loops until the user inputs `ctrl+D` (EOF).
 
-1. ie -> While
-2. e -> not equal to zero
-3. yyu -> the status register u
-4. uaa -> Read character into stack A
-5. uia -> Write character from stack A
-6. o -> End of while block.
+1. `ie ` -> While
+2. `e  ` -> not equal to zero
+3. `yyu` -> the status register u
+4. `uaa` -> Read character into stack A
+5. `uia` -> Write character from stack A
+6. `o  ` -> End of while block.
+
+The status register u is one of five status registers named by vowels. See the reference docs for an explanation of each. Status registers are prefixed with `yy`. U holds a 1 if EOF occurs on a read operation, and 0 otherwise.
 
 Notice that this prints out the entire input string, rather than just the first character of each input! Why?
 

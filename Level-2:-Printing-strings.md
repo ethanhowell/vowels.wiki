@@ -26,9 +26,15 @@ The concept is relatively simple but hard to execute:
 * `y` denotes the beginning of a string (in this context -- vowels are intricately context specific).
 * What follows is a null-terminated string of numbers mapping to ASCII values.
 
-How do you represent numbers in Vowels? Encode them in base five, of course!
+How do you represent numbers in Vowels? Encode them in base five, of course! Use the substitutions in this table:
 
 | e | a | o | i | u |
 |---|---|---|---|---|
 | 0 | 1 | 2 | 3 | 4 |
 
+The string representation of "Hello, World!\n" is shown in this table:
+
+| eouo | 0242 | 72  | H  |
+| euea | 0401 | 101 | e  |
+| euai | 0413 | 108 | l  |
+| euai | 0413 | 108 | l  |

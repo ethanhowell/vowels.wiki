@@ -34,9 +34,18 @@ How do you represent numbers in Vowels? Encode them in base five, of course! Use
 
 The string representation of "Hello, World!\n" is shown in this table:
 
-| .vw  |  b5  | dec | l  |
-|------|------|-----|----|
-| eouo | 0242 | 72  | H  |
-| euea | 0401 | 101 | e  |
-| euai | 0413 | 108 | l  |
-| euai | 0413 | 108 | l  |
+| .vw  |  b5  | dec | asc |
+|------|------|-----|-----|
+| eouo | 0242 | 72  | H   |
+| euea | 0401 | 101 | e   |
+| euai | 0413 | 108 | l   |
+| euai | 0413 | 108 | l   |
+| euoa | 0421 | 111 | o   |
+| eaiu | 0134 | 44  | ,   |
+| eaao | 0112 | 32  | spc |
+| eioo | 0322 | 87  | W   |
+| euoa | 0421 | 111 | o   |
+| euou | 0424 | 114 | r   |
+| euai | 0413 | 108 | l   |
+| eeoe | 0020 | 10  | \n  |
+| eeee | 0000 | 0   | nul |

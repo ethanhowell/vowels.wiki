@@ -49,3 +49,5 @@ The string representation of "Hello, World!\n" is shown in this table:
 | euai | 0413 | 108 | l   |
 | eeoe | 0020 | 10  | \n  |
 | eeee | 0000 | 0   | nul |
+
+Suffice it to say that printing strings is, generally speaking, Not Worth Your Time.

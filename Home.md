@@ -187,7 +187,7 @@ Represented by the vowel `i`. The conditional evaluates to true if the most sign
 #### Positive
 Represented by the vowel `o`. The conditional evaluates to true if the most significant bit of the destination is not set and the value of the destination is not 0.
 #### Not Positive
-Represented by the vowel `o`. The conditional evaluates to true if the most significant bit of the destination is not set or the value of the destination is 0.
+Represented by the vowel `u`. The conditional evaluates to true if the most significant bit of the destination is not set or the value of the destination is 0.
 #### Not Negative
 Represented by the vowel `y`. The conditional evaluates to true if the most significant bit of the destination is not set.
 

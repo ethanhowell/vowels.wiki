@@ -52,4 +52,4 @@ Stacks are much more useful than registers. Here are other operations you can do
 
 ***
 
-If you have understood all of the examples so far, you are now roughly half of the way to Vowels mastery!
+If you have made it this far, congratulations! You have nearly achieved Vowels mastery!

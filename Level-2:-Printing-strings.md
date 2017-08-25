@@ -1,6 +1,4 @@
-Now we turn to the classic Hello World program! I am aware that it is our tradition to start with this program first, but I have made an exception here because of how tedious and difficult to understand the program is. Printing strings is not an easy task in the Vowels language.
-
-Here is Hello World in Vowels:
+Earlier, in Level 0, you copy-pasted the immortal Hello World program. In this level, we will explain how string printing works.
 
     ue
     yeouo
@@ -19,7 +17,7 @@ Here is Hello World in Vowels:
     eeoe
     eeee
 
-Here's how it works:
+Explanation:
 
 * `ue` is the command "write the following null-terminated character string to the terminal".
    * `ue` prints either a string or a stack. For our purposes, we use a string.

@@ -262,7 +262,7 @@ Represented by the vowel `i`. Holds the amount of overflow from the last additio
 Represented by the vowel `o`. Holds the amount of underflow from the last subtraction command, initially at 0 (e.g., if 200 is subtracted from 75, the Underflow Register holds the value 124 (-(75 - 200))). If no underflow occurs, then register has the value 0.
 #### EOF
 Represented by the vowel `u`. Holds a 1 if an end-of-file occurred on a read operation, 0 otherwise.
-#### Numbers
+### Numbers
 Prefixed by the vowel `y` (unless the number is part of a string, in that case only the first number is prefixed by that vowel). The next 4 vowels represent the number in base 5 notation, where `e` corresponds to the digit 0, `a` to the digit 1, `o` to the digit 2, `i` to the digit 3, and `u` to the digit 4. If the number is larger than 255, then only the least-significant 8 bits are used to read the number.
 
 ## Sample Programs:
